@@ -4,8 +4,7 @@
 
 Based in Madrid, Spain.
 
-10+ years of experience building digital products, combining software engineering, UX, technical
-leadership and business understanding.
+10+ years of experience building digital products, combining software engineering, UX, product thinking and business understanding.
 
 I build products from concept to production, covering functional requirements, architecture,
 frontend, backend, integrations, testing and deployment.
@@ -24,7 +23,7 @@ scalable, maintainable and user-centered products.
 - AI Engineering & LLM Applications
 - UX Engineering
 - Automation & System Integration
-- Technical Leadership
+- Software Engineering, Code Reviews & Mentoring
 
 ## What I'm building now
 
