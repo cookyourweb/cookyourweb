@@ -1,6 +1,6 @@
 # Hi, I'm Verónica 👋
 
-**Product Engineer | Frontend Tech Lead | Full-Stack & Applied AI**
+**Product Engineer | Full-Stack & Applied AI**
 
 Based in Madrid, Spain.
 
@@ -69,4 +69,4 @@ browser agent that fills application forms while the user keeps the final click.
 
 [cookyourwebai.es](https://cookyourwebai.es) · [LinkedIn](https://www.linkedin.com/in/veronica4web)
 
-Open to Product Engineer, AI Product Engineer and Technical Lead opportunities.
+Open to Product Engineer, AI Product Engineer and Full-Stack opportunities.
